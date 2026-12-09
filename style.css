@@ -15,7 +15,11 @@ header {
 nav{
     background-color: #3b434e;
     padding: 24px;
+    gap: 10px;
     text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
 }
 
 nav a {
@@ -119,6 +123,11 @@ footer a:hover {
 
 
 /*-- key concepts */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
 
 table, th, td {
   border: 1px solid black;
@@ -174,4 +183,108 @@ td img {
     padding: 15px;
     text-align: center;
 
+}
+
+
+/* this is for the tablet */
+@media only screen and (max-width: 1024px) {
+    .images {
+        flex-direction: row;
+    }
+
+    .images img {
+        width: 100%;
+        height: auto;
+    }
+
+    nav {
+        padding: 15px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    header h1 {
+        padding: 15px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    table, th, td {
+    padding: 8px;
+    font-size: 14px;
+    }
+
+    td img {
+    width: 120px;
+    }
+}
+
+/* this is for the phone */
+@media only screen and (max-width: 600px) {
+    .images {
+        flex-direction: column;
+    }
+
+    .images img {
+        width: 100%;
+        height: auto;
+    }
+    nav {
+        padding: 10px;
+        flex-direction: column;
+    }
+
+    nav a {
+        padding: 10px;
+    }
+
+    main {
+        padding: 5px;
+    }
+
+    header h1 {
+        padding: 5px;
+        font-size: 24px;
+    }
+
+    section {
+        padding: 5px;
+        margin-bottom: 20px;
+    }
+
+    .question {
+    padding: 10px;
+    }
+
+    #results {
+    margin: 10px;
+    padding: 10px;
+    }
+
+    button {
+    padding: 10px;
+    font-size: 14px;
+    }
+
+    table {
+    table-layout: fixed;
+    overflow-wrap: anywhere;
+    }
+
+    table, th, td {
+        padding: 5px;
+        font-size: 12px;
+    }
+
+    td img {
+        width: 100%;
+    }
+
+    td ul {
+        padding-left: 15px;
+    }
 }
